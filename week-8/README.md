@@ -2,13 +2,15 @@
 
 ## What I Did
 
-- Created `transform.py` with four reusable data processing functions using Python and Pandas.
-- Implemented `clean_data()` to remove duplicate rows, convert dates and handle missing values.
-- Developed `calculate_weekly_aggregates()` to calculate weekly revenue, sales record counts and average values.
-- Created `calculate_kpis()` to calculate total revenue, unique customers and average order value.
-- Used `merge_datasets()` to combine sales and customer data using `customer_id` and a left join.
+My role was **Data Processing (Role B)**, focusing on preparing and transforming sales data using Python and Pandas.
+
+- Created `transform.py` with four reusable functions:
+  - `clean_data()` – removes duplicates, converts dates and handles missing values.
+  - `calculate_weekly_aggregates()` – calculates weekly revenue, sales record counts and average values.
+  - `calculate_kpis()` – calculates total revenue, unique customers and average order value.
+  - `merge_datasets()` – combines sales and customer data using a left join.
 - Added error handling to all four functions.
-- Tested the functions with sample data, CSV files and data retrieved from Supabase using Role A's API functions.
+- Tested the functions using sample data, CSV files and Supabase data retrieved through Role A's API functions.
 
 ## Key Findings
 
@@ -17,30 +19,35 @@
 - Total revenue: €2,909,177.98.
 - Unique customers: 2,551.
 - Average sales record value: €287.53.
-- Confirmed that all sales records were preserved after merging the datasets.
+- Verified that all sales records were preserved after merging.
 
 ## Technical Decisions
 
-- **Data cleaning:** Removed duplicates and rows missing essential sales information while preserving records with missing customer IDs.
-- **Weekly aggregation:** Used Pandas `resample()` and `agg()` to calculate weekly metrics.
-- **KPI calculation:** Returned the three main indicators as a Python dictionary.
-- **Left join:** Preserved sales records even when customer information was missing.
-- **Error handling:** Used `try/except` blocks to identify and report errors.
-- **Modular structure:** Kept the processing functions separate from the testing scripts for reuse in the automated pipeline.
+- **Data cleaning:** Preserved sales records with missing customer IDs while removing duplicates and records missing essential sales information.
+- **Weekly aggregation:** Used Pandas `resample()` and `agg()`.
+- **Left join:** Preserved sales records when matching customer information was unavailable.
+- **Modular structure:** Kept data processing functions separate from testing scripts to support reuse.
+
+## Team Results
+
+Our team worked on building an automated ETL pipeline with four roles:
+
+- **Role A – Data Extraction:** Retrieving data from Supabase.
+- **Role B – Data Processing:** Cleaning, transforming and aggregating data.
+- **Role C – Visualization & Export:** Creating charts and exporting results.
+- **Role D – Pipeline Automation:** Connecting the individual components into one automated workflow.
+
+The individual components were developed, and the integration between Roles A, B and C was successfully tested. However, the final automated pipeline was **not fully completed**, as the integration and automation in Role D remained incomplete.
+
+**Team project:** [Supabase API + Python Integration](https://github.com/mariannesisask-afk/urbanstyle-turundus/tree/main/portfolio/week-8)
 
 ## Key Learnings
 
-- Improved my understanding of creating reusable Python functions.
-- Practiced data cleaning, aggregation and merging with Pandas.
-- Learned to test functions with both sample and real-world data.
-- Gained a better understanding of how separate Python modules work together in an ETL pipeline.
-- Learned the importance of testing the integration between different team members' code.
+- Improved my skills in writing reusable Python functions and processing data with Pandas.
+- Learned to test functions using different data sources and test cases.
+- Gained a better understanding of how Python modules work together.
+- Learned the importance of clearly defining interfaces between team members' code and testing the complete pipeline.
 
 ## AI Usage
 
-I used ChatGPT for guidance on Python and Pandas syntax, function structure, error handling, testing and troubleshooting. I reviewed and tested the resulting code using sample data, CSV files and Supabase data.
-
-
-## Teamwork
-
-- [Supabase API + Python Integration](https://github.com/mariannesisask-afk/urbanstyle-turundus/tree/main/portfolio/week-8)
+I used ChatGPT for guidance on Python and Pandas syntax, function structure, testing and troubleshooting. I reviewed and validated the code using sample data, CSV files and Supabase data.
