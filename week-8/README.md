@@ -28,6 +28,13 @@ My role was **Data Processing (Role B)**, focusing on preparing and transforming
 - **Left join:** Preserved sales records when matching customer information was unavailable.
 - **Modular structure:** Kept data processing functions separate from testing scripts to support reuse.
 
+## Files
+
+- `transform.py` – Four reusable functions for data cleaning, weekly aggregation, KPI calculation, and dataset merging.
+- `data_processing_tests.ipynb` – Jupyter Notebook for testing data processing functions with sample and real data.
+- `test_CSV_transform.py` – Tests of data processing functions using CSV files provided by Role A.
+- `test_supabase_transform.py` – Integration test of Roles A and B using data retrieved directly from Supabase.
+
 ## Team Results
 
 Our team worked on building an automated ETL pipeline with four roles:
