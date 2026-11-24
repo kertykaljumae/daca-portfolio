@@ -65,7 +65,9 @@ This repository contains my DACA learning projects and portfolio.
 
 &#x20;
 
-- **GitHub:** \[github.com/kertykaljumae](https://github.com/kertykaljumae)
+- **GitHub:** [github.com/kertykaljumae](https://github.com/kertykaljumae)
 
 - **Email:** kerty.kaljumae@gmail.com
+
+- **LinkedIn:** www.linkedin.com/in/kerty-kaljumäe
 
