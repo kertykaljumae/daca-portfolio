@@ -120,7 +120,14 @@ This repository contains my DACA learning projects and portfolio.
 
 ### Week 9: Career Preparation for Data Analyst
 
- - coming soon...
+- coming soon...
+
+
+### Week 10: Portfolio and Final Presentation
+
+- coming soon...
+
+
 
 ## Skills
 
@@ -128,9 +135,9 @@ This repository contains my DACA learning projects and portfolio.
 
 - **SQL:** PostgreSQL, Supabase
 
-- **Python:** pandas, plotly (coming soon...)
+- **Python:** pandas, plotly
 
-- **Visualization:** Power BI / Streamlit (coming soon...)
+- **Visualization:** Power BI 
 
 - **Tools:** Git, GitHub, VS Code
 
