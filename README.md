@@ -118,10 +118,16 @@ This repository contains my DACA learning projects and portfolio.
 
 &#x20;
 
-### Week 9: Career Preparation for Data Analyst
+### Week 9: Career Preparation & Recruitment Guide
 
-- coming soon...
+- Developed a recruitment guide for data analyst candidates as part of a team project
+- Focused on the People Manager perspective, evaluating communication, problem-solving, teamwork, and cultural fit
+- Defined assessment criteria, green and red flags for technical skills and portfolio evaluation
+- Contributed recommendations for assessing candidates through practical assignments and portfolio reviews
+- Used AI to structure, refine, and summarize recruitment evaluation criteria
+- **Skills developed:** candidate assessment, analytical thinking, communication, teamwork, recruitment processes, and professional portfolio evaluation
 
+&#x20;
 
 ### Week 10: Portfolio and Final Presentation
 
